@@ -1,0 +1,5 @@
+[
+  { "date": "2026-03-20", "bootTime": 1500, "memoryUsage": 400, "status": "Pass", "passRate": 95.0 },
+  { "date": "2026-03-21", "bootTime": 1800, "memoryUsage": 550, "status": "Fail", "passRate": 80.0 },
+  { "date": "2026-03-22", "bootTime": 1900, "memoryUsage": 600, "status": "Fail", "passRate": 85.5 }
+]

@@ -1,0 +1,17 @@
+{
+  "lastUpdated": "2026-03-22T02:47:58Z",
+  "models": [
+    {
+      "name": "Model-A",
+      "status": "Pass",
+      "latestPassRate": 100.0,
+      "availableDates": ["2026-03-20", "2026-03-21", "2026-03-22"]
+    },
+    {
+      "name": "Model-B",
+      "status": "Fail",
+      "latestPassRate": 85.5,
+      "availableDates": ["2026-03-20", "2026-03-21", "2026-03-22"]
+    }
+  ]
+}
