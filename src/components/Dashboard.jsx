@@ -12,7 +12,7 @@ const Dashboard = () => {
     useEffect(() => {
         const fetchManifest = async () => {
             try {
-                const response = await fetch('/data/manifest.json');
+                const response = await fetch(`${import.meta.env.BASE_URL}data/manifest.json`);
                 if (!response.ok) throw new Error('Failed to load manifest data.');
                 const data = await response.json();
                 setManifest(data);
@@ -29,7 +29,7 @@ const Dashboard = () => {
         if (!selectedModel) return;
         const fetchHistory = async () => {
             try {
-                const response = await fetch(`/data/${selectedModel}/history.json`);
+                const response = await fetch(`${import.meta.env.BASE_URL}data/${selectedModel}/history.json`);
                 if (!response.ok) throw new Error('History Data fetch failed');
                 const data = await response.json();
                 setHistoryData(data);
